@@ -189,4 +189,8 @@ ul {
   .section { padding: 4rem 0; }
   .section-title { font-size: 2rem; margin-bottom: 2rem; }
   .container { padding: 0 1.5rem; }
+  
+  /* Navbar Mobile Fix */
+  .desktop-nav { display: none !important; }
+  .mobile-toggle { display: block !important; }
 }
