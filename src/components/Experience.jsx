@@ -8,15 +8,17 @@ const Experience = () => {
       company: 'Synoris Information Systems Pvt. Ltd.',
       duration: 'Dec 2025 - Present',
       location: 'Surat',
-      description: 'Developing scalable MERN applications, building secure REST APIs, implementing JWT Authentication, and managing MongoDB databases. Utilizing Git/GitHub for version control.'
+      description:
+        'Developing scalable MERN applications, building secure REST APIs, implementing JWT Authentication, and managing MongoDB databases. Utilizing Git/GitHub for version control.',
     },
     {
       role: 'Junior Software Engineer',
       company: 'Kingasterisk Technologies',
       duration: 'Jun 2025 - Dec 2025',
       location: 'Ahmedabad',
-      description: 'Developed responsive and user-friendly web applications using React.js frontend development. Handled API integration and backend logic with Express.js & MongoDB.'
-    }
+      description:
+        'Developed responsive and user-friendly web applications using React.js frontend development. Handled API integration and backend logic with Express.js & MongoDB.',
+    },
   ];
 
   return (
@@ -24,13 +26,23 @@ const Experience = () => {
       <h2 className="section-title text-gradient">Experience</h2>
       <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem', maxWidth: '800px', margin: '0 auto' }}>
         {experiences.map((exp, index) => (
-          <div key={index} className={`glass-panel animate-slide-up delay-${index + 1}`} style={{ position: 'relative', paddingLeft: '3rem' }}>
-            <div style={{ position: 'absolute', left: '-1rem', top: '2rem', background: 'var(--gradient-text)', width: '3rem', height: '3rem', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 0 20px rgba(99, 102, 241, 0.5)' }}>
+          <div key={exp.company} className={`glass-panel experience-card animate-slide-up delay-${index + 1}`}>
+            <div className="experience-badge">
               <Briefcase color="white" size={20} />
             </div>
-            <h3 style={{ fontSize: '1.5rem', marginBottom: '0.5rem' }}>{exp.role}</h3>
+            <h3 style={{ fontSize: '1.45rem', marginBottom: '0.4rem' }}>{exp.role}</h3>
             <h4 style={{ color: 'var(--accent-primary)', marginBottom: '0.5rem', fontWeight: '500' }}>{exp.company}</h4>
-            <div style={{ display: 'flex', justifyContent: 'space-between', color: 'var(--text-secondary)', fontSize: '0.9rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
+            <div
+              style={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                color: 'var(--text-secondary)',
+                fontSize: '0.9rem',
+                marginBottom: '1rem',
+                flexWrap: 'wrap',
+                gap: '0.5rem',
+              }}
+            >
               <span>{exp.duration}</span>
               <span>{exp.location}</span>
             </div>
